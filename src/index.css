@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* VastraVerse - Indian Fashion Design System */
+    --background: 35 30% 98%;
+    --foreground: 25 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 25 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 20% 15%;
+
+    /* Rich Jewel Tones - Primary */
+    --primary: 340 65% 47%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Gold Accent */
+    --secondary: 45 90% 55%;
+    --secondary-foreground: 25 20% 15%;
+
+    /* Terracotta Muted */
+    --muted: 25 40% 92%;
+    --muted-foreground: 25 15% 45%;
+
+    /* Emerald Accent */
+    --accent: 160 60% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 25 20% 88%;
+    --input: 25 20% 88%;
+    --ring: 340 65% 47%;
+
+    --radius: 0.5rem;
+
+    /* Custom VastraVerse tokens */
+    --indigo: 240 60% 35%;
+    --ruby: 340 65% 47%;
+    --emerald: 160 60% 45%;
+    --gold: 45 90% 55%;
+    --terracotta: 15 60% 60%;
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(340 65% 47%) 0%, hsl(15 60% 60%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(25 40% 98%) 100%);
+    
+    /* Shadows */
+    --shadow-elegant: 0 4px 20px -2px hsl(340 65% 47% / 0.15);
+    --shadow-card: 0 2px 8px -1px hsl(25 20% 15% / 0.1);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 25 25% 8%;
+    --foreground: 35 20% 95%;
+
+    --card: 25 20% 12%;
+    --card-foreground: 35 20% 95%;
+
+    --popover: 25 20% 12%;
+    --popover-foreground: 35 20% 95%;
+
+    --primary: 340 70% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 45 85% 60%;
+    --secondary-foreground: 25 20% 15%;
+
+    --muted: 25 15% 18%;
+    --muted-foreground: 35 10% 65%;
+
+    --accent: 160 55% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 25 15% 22%;
+    --input: 25 15% 22%;
+    --ring: 340 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
